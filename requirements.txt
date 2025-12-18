@@ -1,0 +1,8 @@
+streamlit
+yfinance
+anthropic
+plotly
+feedparser
+python-dotenv
+pandas
+ta
