@@ -1,6 +1,6 @@
 """
 AI Stock Picker - Streamlit Web Application
-Uses Claude AI to analyze stocks for long-term investing.
+Uses AI to analyze stocks for long-term investing.
 """
 
 import streamlit as st
@@ -259,7 +259,7 @@ def display_analysis(analysis: dict):
 
 def main():
     st.title("📈 AI Stock Picker")
-    st.caption("Powered by Claude AI - Long-term Investment Analysis")
+    st.caption("AI-Powered Long-term Investment Analysis")
 
     # Sidebar
     with st.sidebar:
@@ -359,7 +359,7 @@ def main():
         tab1, tab2, tab3, tab4, tab5 = st.tabs(["📊 AI Analysis", "📈 Charts", "📉 Technical Analysis", "💼 Financials", "📰 News"])
 
         with tab1:
-            with st.spinner("🤖 Claude is analyzing this stock..."):
+            with st.spinner("🤖 AI is analyzing this stock..."):
                 # Fetch news
                 news = get_stock_news(ticker, financials['name'])
                 news_text = format_news_for_analysis(news)
@@ -605,7 +605,7 @@ def main():
         4. Add promising stocks to your watchlist for tracking
 
         ### What you'll get:
-        - **AI-Powered Analysis** - Claude analyzes financials and news
+        - **AI-Powered Analysis** - AI analyzes financials and news
         - **Investment Rating** - Score from 1-10 based on long-term potential
         - **Bull & Bear Cases** - Balanced view of pros and cons
         - **Entry Price Range** - Suggested buying range

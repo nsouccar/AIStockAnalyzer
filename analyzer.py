@@ -1,5 +1,5 @@
 """
-Stock analyzer using Claude API.
+Stock analyzer using Anthropic API.
 Generates investment analysis based on financial data and news.
 """
 
@@ -16,7 +16,7 @@ load_dotenv()
 
 
 def create_analysis_prompt(financials: dict, news_text: str) -> str:
-    """Create a structured prompt for Claude to analyze the stock."""
+    """Create a structured prompt for the AI to analyze the stock."""
 
     # Format financial data for the prompt
     metrics_text = f"""
@@ -123,7 +123,7 @@ Respond ONLY with the JSON object, no additional text."""
 
 def analyze_stock(financials: dict, news_text: str, api_key: Optional[str] = None) -> Optional[dict]:
     """
-    Send stock data to Claude for analysis and parse the response.
+    Send stock data to AI for analysis and parse the response.
 
     Args:
         financials: Financial metrics dictionary from stock_fetcher
@@ -162,11 +162,11 @@ def analyze_stock(financials: dict, news_text: str, api_key: Optional[str] = Non
         return analysis
 
     except json.JSONDecodeError as e:
-        print(f"Failed to parse Claude response as JSON: {e}")
+        print(f"Failed to parse AI response as JSON: {e}")
         print(f"Response was: {response_text[:500]}...")
         return None
     except Exception as e:
-        print(f"Error calling Claude API: {e}")
+        print(f"Error calling API: {e}")
         return None
 
 
